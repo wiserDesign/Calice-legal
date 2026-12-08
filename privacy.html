@@ -30,6 +30,8 @@
     .lang-bar a, .lang-bar span { font-size: 11px; font-weight: 600; letter-spacing: 0.5px; padding: 4px 8px; border-radius: 5px; text-decoration: none; text-transform: uppercase; color: var(--muted); transition: color 0.2s, background 0.2s; }
     .lang-bar a:hover { color: var(--soft-white); background: rgba(255,255,255,0.07); }
     .lang-bar .active { color: var(--gold); background: rgba(212,168,83,0.12); }
+    .section a { color: var(--gold); text-decoration: none; }
+    .section a:hover { text-decoration: underline; }
   </style>
 </head>
 <body>
@@ -47,38 +49,63 @@
     <h1>Privacy Policy</h1>
   </header>
   <main>
-    <p class="updated">Ultimo aggiornamento: marzo 2025</p>
+    <!-- Generato da Calice/scripts/build_legal_site.py dagli ARB dell'app: non modificare a mano. -->
+    <p class="updated">Ultimo aggiornamento: dicembre 2026</p>
 
     <div class="section">
       <h2>1. Titolare del trattamento</h2>
-      <p>Il titolare del trattamento dei dati personali è l'operatore di Calice (di seguito "Titolare"). Per esercitare i tuoi diritti o per qualsiasi richiesta relativa alla privacy, puoi contattarci all'indirizzo support@caliceapp.com.</p>
+      <p>Il titolare del trattamento dei dati personali è composto da Fabio Catapano e Mario Salierno, persone fisiche, operatori di Calice (di seguito "Titolare"), contattabile tramite PEC all'indirizzo <a href="mailto:mario.salierno@pec.it">mario.salierno@pec.it</a>. Per esercitare i tuoi diritti o per qualsiasi richiesta relativa alla privacy puoi scriverci all'indirizzo <a href="mailto:support@caliceapp.com">support@caliceapp.com</a>.</p>
     </div>
 
     <div class="section">
       <h2>2. Dati raccolti</h2>
-      <p>Calice raccoglie i seguenti dati:
+      <p>Calice tratta i seguenti dati:
 
-- Dati di account: indirizzo email e, facoltativamente, nome visualizzato, necessari per la registrazione e l'autenticazione.
+• Dati di account: indirizzo email, password (conservata solo in forma cifrata) e nome e cognome indicati in registrazione. Se accedi con Apple o con Google riceviamo da loro email e nome; con Apple puoi scegliere di nascondere la tua email.
 
-- Dati del diario: informazioni sui vini inseriti (nome, produttore, annata, regione, note di degustazione, valutazioni, foto). Questi dati sono di tua esclusiva proprietà.
+• Dati del diario: informazioni sui vini inseriti (nome, produttore, annata, regione, note di degustazione, valutazioni, foto delle etichette). Questi dati sono di tua esclusiva proprietà.
 
-- Dati tecnici: log di accesso e informazioni sul dispositivo raccolti automaticamente dal provider di backend (Supabase) per garantire la sicurezza del servizio.</p>
+• Dati inviati alle funzioni AI: le foto delle etichette che scegli di scansionare e, per la stima di uno stile, tipologia, vitigno e zona (vedi la sezione 7).
+
+• Dati di acquisto: identificativo dell'account, prodotti acquistati, data e stato degli acquisti in-app. I dati di pagamento (carta, conto) sono gestiti da Apple e Google: Calice non li riceve mai.
+
+• Codici regalo: email e nome di chi acquista e, se indicato, nome del destinatario, per inviare il codice via email.
+
+• Dati tecnici: log di accesso, indirizzo IP e informazioni sul dispositivo raccolti dai fornitori del servizio per garantirne il funzionamento e la sicurezza.
+
+• Statistiche d'uso: solo con il tuo consenso, eventi come l'apertura dell'app, la registrazione o il salvataggio di un vino, associati a un identificativo casuale dell'installazione e non al tuo account (vedi la sezione 10).
+
+• Report degli arresti anomali: solo con il tuo consenso, quando l'app va in errore, tipo di errore, punto del codice, modello e sistema operativo del dispositivo e versione dell'app (vedi la sezione 10).</p>
     </div>
 
     <div class="section">
-      <h2>3. Finalità del trattamento</h2>
-      <p>I dati sono trattati esclusivamente per:
+      <h2>3. Finalità e base giuridica</h2>
+      <p>Trattiamo i dati per queste finalità:
 
-- Fornire e mantenere il servizio Calice.
-- Sincronizzare il tuo diario su più dispositivi.
-- Garantire la sicurezza dell'account.
+• Fornire il servizio, sincronizzare il diario su più dispositivi e gestire l'account: esecuzione del contratto (art. 6.1.b GDPR).
+
+• Compilare la scheda dalla foto dell'etichetta e stimare il profilo di uno stile con l'AI, solo quando lo richiedi: esecuzione del contratto, con l'informativa che ti mostriamo al primo utilizzo.
+
+• Gestire gli acquisti di Calice Pro e i codici regalo: esecuzione del contratto e obblighi di legge (art. 6.1.b e 6.1.c GDPR).
+
+• Garantire la sicurezza del servizio e prevenire abusi, per esempio con i limiti giornalieri delle funzioni AI: legittimo interesse (art. 6.1.f GDPR).
+
+• Raccogliere statistiche d'uso per migliorare l'app e report degli arresti anomali per correggere gli errori: consenso (art. 6.1.a GDPR), chiesto separatamente per le due finalità e revocabile in qualsiasi momento da Profilo → Privacy.
 
 I tuoi dati non sono venduti, ceduti o condivisi con terzi a fini commerciali o pubblicitari.</p>
     </div>
 
     <div class="section">
       <h2>4. Conservazione dei dati</h2>
-      <p>I dati vengono conservati per tutta la durata del tuo account. Puoi richiedere la cancellazione definitiva di tutti i dati in qualsiasi momento dalla sezione Profilo → Zona pericolosa → Elimina account. La cancellazione è immediata e irreversibile.</p>
+      <p>I dati vengono conservati per tutta la durata del tuo account. Puoi eliminare definitivamente l'account e tutti i dati in qualsiasi momento da Profilo → Zona pericolosa → Elimina account: la cancellazione è immediata e irreversibile, e chiediamo la cancellazione dei tuoi dati anche a RevenueCat.
+
+Le foto inviate alle funzioni AI servono solo a elaborare la richiesta: Calice le conserva soltanto nel tuo diario, se scegli di salvarle. Il contatore giornaliero delle richieste AI contiene solo identificativo, data e numero di richieste e viene cancellato con l'account.
+
+Le statistiche d'uso sono conservate da Google Analytics in forma dettagliata per 2 mesi. I report degli arresti anomali sono conservati da Firebase Crashlytics per 90 giorni.
+
+Per poter ripristinare il servizio in caso di guasto conserviamo copie di sicurezza (backup) del database e delle foto per 30 giorni: i dati cancellati possono restare nei backup fino alla loro scadenza automatica.
+
+I dati sugli acquisti possono essere conservati più a lungo quando lo richiede la legge, per esempio a fini fiscali.</p>
     </div>
 
     <div class="section">
@@ -87,16 +114,78 @@ I tuoi dati non sono venduti, ceduti o condivisi con terzi a fini commerciali o 
     </div>
 
     <div class="section">
-      <h2>6. I tuoi diritti (GDPR)</h2>
+      <h2>6. Fornitori che trattano i dati</h2>
+      <p>Per fornire il servizio ci affidiamo a questi fornitori, che trattano i dati per nostro conto come responsabili del trattamento (art. 28 GDPR) e solo per le finalità indicate:
+
+• Supabase Inc.: database, autenticazione, archiviazione delle foto e funzioni server (data center in Europa).
+
+• Groq Inc. (USA): analisi AI delle foto delle etichette e stima dei profili degli stili.
+
+• OpenRouter Inc. (USA): instradamento delle richieste AI verso i fornitori dei modelli, se usato in alternativa o in aggiunta a Groq.
+
+• RevenueCat Inc. (USA): gestione degli acquisti in-app e dello stato di Calice Pro.
+
+• Resend Inc. (USA): invio delle email con i codici regalo.
+
+• GitHub Inc. (USA): conservazione delle copie di sicurezza (backup) in un archivio privato.
+
+• Google LLC (USA): statistiche d'uso con Google Analytics for Firebase e report degli arresti anomali con Firebase Crashlytics, solo con il tuo consenso.
+
+Apple e Google, per gli acquisti sugli store e per l'accesso con Apple o con Google, agiscono come titolari autonomi secondo le proprie informative.</p>
+    </div>
+
+    <div class="section">
+      <h2>7. Funzioni AI</h2>
+      <p>La compilazione dalla foto dell'etichetta e la stima AI di uno stile partono solo quando le richiedi. La prima volta ti mostriamo un avviso e la richiesta parte solo se accetti.
+
+La foto, oppure tipologia, vitigno e zona, passa dal nostro server al fornitore AI, che restituisce i dati letti o il profilo stimato. Non inviamo il tuo nome né la tua email. Ti consigliamo di non fotografare persone o documenti insieme all'etichetta.
+
+Puoi sempre compilare la scheda a mano, senza usare l'AI.</p>
+    </div>
+
+    <div class="section">
+      <h2>8. Trasferimenti fuori dall'Unione Europea</h2>
+      <p>Alcuni fornitori (Groq, OpenRouter, RevenueCat, Resend, Google, GitHub e, per le attività di assistenza, Supabase) hanno sede negli Stati Uniti. I trasferimenti avvengono sulla base della decisione di adeguatezza UE-USA (EU-U.S. Data Privacy Framework) per i fornitori certificati, oppure delle clausole contrattuali standard approvate dalla Commissione Europea (art. 46 GDPR).
+
+Puoi chiederci una copia delle garanzie scrivendo a <a href="mailto:support@caliceapp.com">support@caliceapp.com</a>.</p>
+    </div>
+
+    <div class="section">
+      <h2>9. I tuoi diritti (GDPR)</h2>
       <p>Ai sensi del Regolamento UE 2016/679 (GDPR) hai diritto a:
 
-- Accedere ai tuoi dati personali.
-- Rettificare dati inesatti.
-- Cancellare ("diritto all'oblio") tutti i dati — esercitabile direttamente dall'app o scrivendo a support@caliceapp.com.
-- Portabilità dei dati.
-- Opporsi al trattamento.
+• Accedere ai tuoi dati personali.
+• Rettificare dati inesatti.
+• Cancellare ("diritto all'oblio") tutti i dati, direttamente dall'app.
+• Portabilità dei dati.
+• Limitare il trattamento od opporti.
+• Revocare il consenso in qualsiasi momento, senza effetti sui trattamenti già svolti.
+• Proporre reclamo al Garante per la protezione dei dati personali (garanteprivacy.it).
 
-Per esercitare questi diritti scrivi a support@caliceapp.com.</p>
+Per esercitare questi diritti scrivi a <a href="mailto:support@caliceapp.com">support@caliceapp.com</a>.</p>
+    </div>
+
+    <div class="section">
+      <h2>10. Cookie, tracciamento e statistiche</h2>
+      <p>Calice non usa cookie di profilazione né sistemi di tracciamento pubblicitario, e non raccoglie identificativi pubblicitari.
+
+Ti chiediamo il consenso una sola volta, separatamente per due finalità, prima di raccogliere qualsiasi dato. Le opzioni sono disattivate finché non scegli tu, e senza consenso non raccogliamo nulla:
+
+• Statistiche d'uso: con Google Analytics for Firebase misuriamo in forma aggregata come viene usata l'app, per esempio quante persone completano la registrazione o salvano il primo vino, così da migliorarla.
+
+• Report degli arresti anomali: con Firebase Crashlytics riceviamo i dati tecnici degli errori dell'app per correggerli.
+
+Gli eventi e i report non contengono il tuo nome, la tua email né il contenuto del tuo diario. Puoi cambiare le due scelte in qualsiasi momento da Profilo → Privacy.</p>
+    </div>
+
+    <div class="section">
+      <h2>11. Minori</h2>
+      <p>Calice è riservata a chi ha almeno 18 anni e l'età legale per il consumo di bevande alcoliche nel proprio paese, se più alta (ad esempio 21 anni negli Stati Uniti). Non raccogliamo consapevolmente dati di minori: se veniamo a sapere che un account appartiene a un minore, lo eliminiamo insieme ai relativi dati.</p>
+    </div>
+
+    <div class="section">
+      <h2>12. Modifiche alla policy</h2>
+      <p>Possiamo aggiornare questa informativa. Ti avvisiamo delle modifiche rilevanti con un avviso nell'app e, quando opportuno, via email, prima che si applichino. Se una modifica riguarda un trattamento basato sul tuo consenso, te lo chiediamo di nuovo. La data dell'ultimo aggiornamento è indicata in cima alla pagina.</p>
     </div>
   </main>
   <footer>
