@@ -37,6 +37,8 @@
     .deleted-list { display: flex; flex-direction: column; gap: 6px; margin-top: 4px; }
     .deleted-item { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--muted); }
     .deleted-item svg { width: 14px; height: 14px; color: #C0392B; flex-shrink: 0; }
+    .kept-list .deleted-item { align-items: flex-start; }
+    .kept-list .deleted-item svg { color: #D4A853; margin-top: 2px; }
     .warning-card { display: flex; align-items: flex-start; gap: 16px; padding: 16px 18px; background: rgba(192,57,43,0.08); border: 1px solid rgba(192,57,43,0.2); border-radius: 16px; }
     .warning-card svg { width: 20px; height: 20px; color: #C0392B; flex-shrink: 0; margin-top: 1px; }
     .warning-text { font-size: 13px; color: var(--muted); line-height: 1.6; }
@@ -124,10 +126,46 @@
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m15 9-6 6"/><path d="m9 9 6 6"/></svg>
             Note di degustazione e valutazioni
           </div>
+          <div class="deleted-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m15 9-6 6"/><path d="m9 9 6 6"/></svg>
+            Stato di Calice Pro e codici regalo non ancora riscattati
+          </div>
+          <div class="deleted-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m15 9-6 6"/><path d="m9 9 6 6"/></svg>
+            Contatore delle richieste AI
+          </div>
+          <div class="deleted-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m15 9-6 6"/><path d="m9 9 6 6"/></svg>
+            Dati di acquisto presso RevenueCat (ne chiediamo la cancellazione)
+          </div>
         </div>
       </div>
     </div>
 
+
+    <!-- Cosa può restare -->
+    <div class="card">
+      <div class="card-icon" style="background: rgba(212,168,83,0.12);">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#D4A853" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+      </div>
+      <div class="card-body">
+        <div class="card-title">Dati che possono restare per un periodo limitato</div>
+        <div class="deleted-list kept-list">
+          <div class="deleted-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            Copie di sicurezza (backup): cancellate automaticamente entro 30 giorni
+          </div>
+          <div class="deleted-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            Statistiche d'uso e report degli errori, solo se avevi dato il consenso: non collegati al tuo account, cancellati automaticamente entro 2 mesi (statistiche) e 90 giorni (report)
+          </div>
+          <div class="deleted-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            Dati sugli acquisti, solo quando la legge ne richiede la conservazione (per esempio a fini fiscali)
+          </div>
+        </div>
+      </div>
+    </div>
     <!-- Avviso irreversibile -->
     <div class="warning-card">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg>

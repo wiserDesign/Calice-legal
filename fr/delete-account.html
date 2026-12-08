@@ -36,6 +36,8 @@
     .deleted-list { display: flex; flex-direction: column; gap: 6px; margin-top: 4px; }
     .deleted-item { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--muted); }
     .deleted-item svg { width: 14px; height: 14px; color: #C0392B; flex-shrink: 0; }
+    .kept-list .deleted-item { align-items: flex-start; }
+    .kept-list .deleted-item svg { color: #D4A853; margin-top: 2px; }
     .warning-card { display: flex; align-items: flex-start; gap: 16px; padding: 16px 18px; background: rgba(192,57,43,0.08); border: 1px solid rgba(192,57,43,0.2); border-radius: 16px; }
     .warning-card svg { width: 20px; height: 20px; color: #C0392B; flex-shrink: 0; margin-top: 1px; }
     .warning-text { font-size: 13px; color: var(--muted); line-height: 1.6; }
@@ -120,6 +122,43 @@
           <div class="deleted-item">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m15 9-6 6"/><path d="m9 9 6 6"/></svg>
             Notes de dégustation et évaluations
+          </div>
+          <div class="deleted-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m15 9-6 6"/><path d="m9 9 6 6"/></svg>
+            Statut Calice Pro et codes cadeaux non encore utilisés
+          </div>
+          <div class="deleted-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m15 9-6 6"/><path d="m9 9 6 6"/></svg>
+            Compteur des requêtes d'IA
+          </div>
+          <div class="deleted-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m15 9-6 6"/><path d="m9 9 6 6"/></svg>
+            Données d'achat détenues par RevenueCat (nous demandons leur suppression)
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- Ce qui peut rester -->
+    <div class="card">
+      <div class="card-icon" style="background: rgba(212,168,83,0.12);">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#D4A853" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+      </div>
+      <div class="card-body">
+        <div class="card-title">Données pouvant être conservées pour une durée limitée</div>
+        <div class="deleted-list kept-list">
+          <div class="deleted-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            Copies de sauvegarde : supprimées automatiquement sous 30 jours
+          </div>
+          <div class="deleted-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            Statistiques d'utilisation et rapports d'erreurs, uniquement si vous aviez donné votre consentement : non liés à votre compte, supprimés automatiquement sous 2 mois (statistiques) et 90 jours (rapports)
+          </div>
+          <div class="deleted-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            Données d'achat, uniquement lorsque la loi impose leur conservation (par exemple à des fins fiscales)
           </div>
         </div>
       </div>
